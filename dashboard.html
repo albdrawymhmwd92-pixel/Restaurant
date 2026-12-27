@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Plate & Pine | Operations</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="public/build/assets/app-BgItgo9n.css" />
+    </head>
+    <body>
+        <div class="app-shell">
+            <aside class="sidebar" id="sidebar">
+                <div class="brand">
+                    <span class="brand-mark">P</span>
+                    <span>plate <i>&</i> pine</span>
+                </div>
+                <div class="location-switcher">
+                    <span class="status-dot"></span>
+                    <span
+                        ><b>Downtown</b
+                        ><small>Open · Closes 11:00 PM</small></span
+                    >
+                    <span class="chevron">⌄</span>
+                </div>
+                <nav class="main-nav">
+                    <p class="nav-label">Workspace</p>
+                    <button class="nav-item active" data-view="overview">
+                        <span class="nav-icon">◒</span> Overview
+                    </button>
+                    <button class="nav-item" data-view="orders">
+                        <span class="nav-icon">≡</span> Orders
+                        <span class="nav-count">4</span>
+                    </button>
+                    <button class="nav-item" data-view="floor">
+                        <span class="nav-icon">⌗</span> Floor plan
+                    </button>
+                    <button class="nav-item" data-view="menu">
+                        <span class="nav-icon">✦</span> Menu
+                    </button>
+                    <p class="nav-label">Manage</p>
+                    <button class="nav-item" data-view="team">
+                        <span class="nav-icon">◎</span> Team
+                    </button>
+                    <button class="nav-item" data-view="reports">
+                        <span class="nav-icon">▥</span> Reports
+                    </button>
+                </nav>
+                <div class="sidebar-bottom">
+                    <div class="upgrade-card">
+                        <span class="spark">✳</span>
+                        <b>Make every shift count.</b>
+                        <p>See what your team can do with Plate & Pine Pro.</p>
+                        <a href="#reports">Explore Pro <span>↗</span></a>
+                    </div>
+                    <button class="nav-item">
+                        <span class="nav-icon">⚙</span> Settings
+                    </button>
+                    <div class="profile">
+                        <div class="avatar clay">JD</div>
+                        <span
+                            ><b>Jordan Davis</b><small>Operations</small></span
+                        >
+                    </div>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <header class="topbar">
+                    <button class="mobile-menu" id="menu-toggle">☰</button>
+                    <div class="breadcrumb">
+                        <span>Monday, June 24, 2024</span><b>/</b
+                        ><strong>Operations</strong>
+                    </div>
+                    <div class="top-actions">
+                        <a class="view-site-button" href="restaurant-final.html"
+                            >View restaurant <span>↗</span></a
+                        >
+                        <button class="icon-button" aria-label="Notifications">
+                            ♢<span class="notification-dot"></span>
+                        </button>
+                        <button class="help-button">
+                            ? <span>Help center</span>
+                        </button>
+                    </div>
+                </header>
+
+                <div class="page-content">
+                    <section class="view-panel active" data-panel="overview">
+                        <div class="page-heading">
+                            <div>
+                                <p class="eyebrow">
+                                    Monday, June 24
+                                    <span class="live-pill"
+                                        ><span></span> Live</span
+                                    >
+                                </p>
+                                <h1>Good afternoon, Jordan.</h1>
+                                <p class="heading-copy">
+                                    Here’s what’s happening at Plate & Pine
+                                    today.
+                                </p>
+                            </div>
+                            <a class="primary-button" href="#orders"
+                                ><span>＋</span> New order</a
+                            >
+                        </div>
+
+                        <div class="metric-grid">
+                            <article class="metric-card featured">
+                                <div class="metric-top">
+                                    <span>Today’s revenue</span
+                                    ><span class="metric-menu">•••</span>
+                                </div>
+                                <div class="metric-value">
+                                    $4,286<span>.50</span>
+                                </div>
+                                <div class="metric-trend positive">
+                                    ↗ 12.4% <small>vs. last Monday</small>
+                                </div>
+                                <div class="sparkline">
+                                    <i></i><i></i><i></i><i></i><i></i><i></i
+                                    ><i></i><i></i>
+                                </div>
+                            </article>
+                            <article class="metric-card">
+                                <div class="metric-top">
+                                    <span>Orders</span
+                                    ><span class="metric-icon mint">≡</span>
+                                </div>
+                                <div class="metric-value dark">84</div>
+                                <div class="metric-trend positive">
+                                    ↗ 8.2% <small>vs. last Monday</small>
+                                </div>
+                                <div class="bar-chart">
+                                    <i style="height: 35%"></i
+                                    ><i style="height: 55%"></i
+                                    ><i style="height: 76%"></i
+                                    ><i style="height: 100%"></i>
+                                </div>
+                            </article>
+                            <article class="metric-card">
+                                <div class="metric-top">
+                                    <span>Avg. order value</span
+                                    ><span class="metric-icon blush">↗</span>
+                                </div>
+                                <div class="metric-value dark">
+                                    $51<span>.03</span>
+                                </div>
+                                <div class="metric-trend positive">
+                                    ↗ 3.1% <small>vs. last Monday</small>
+                                </div>
+                                <div class="mini-area"></div>
+                            </article>
+                            <article class="metric-card">
+                                <div class="metric-top">
+                                    <span>Table turnover</span
+                                    ><span class="metric-icon butter">◷</span>
+                                </div>
+                                <div class="metric-value dark">
+                                    1<span>.8x</span>
+                                </div>
+                                <div class="metric-trend negative">
+                                    ↘ 0.4% <small>vs. last Monday</small>
+                                </div>
+                                <div class="turnover-bars">
+                                    <span style="height: 45%"></span
+                                    ><span style="height: 70%"></span
+                                    ><span style="height: 92%"></span>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="content-grid">
+                            <section class="surface orders-surface">
+                                <div class="surface-heading">
+                                    <div>
+                                        <h2>Live orders</h2>
+                                        <p>
+                                            Track every order from open to
+                                            served.
+                                        </p>
+                                    </div>
+                                    <button
+                                        class="text-button"
+                                        data-view="orders"
+                                    >
+                                        View all <span>→</span>
+                                    </button>
+                                </div>
+                                <div class="order-list">
+                                    <div class="order-row">
+                                        <div class="order-id">
+                                            <span class="order-dot sage"></span
+                                            ><strong>#1043</strong
+                                            ><small
+                                                >Bar service · Mahmoud</small
+                                            >
+                                        </div>
+                                        <div class="order-detail">
+                                            <span>1 item</span
+                                            ><small>4:39 PM</small>
+                                        </div>
+                                        <div class="order-total">$28.00</div>
+                                        <div class="status-wrap">
+                                            <span class="status ready"
+                                                >Ready</span
+                                            ><button class="tiny-action">
+                                                →
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="order-row">
+                                        <div class="order-id">
+                                            <span class="order-dot coral"></span
+                                            ><strong>#1042</strong
+                                            ><small
+                                                >Table 8 · Maya Thompson</small
+                                            >
+                                        </div>
+                                        <div class="order-detail">
+                                            <span>2 items</span
+                                            ><small>12:42 PM</small>
+                                        </div>
+                                        <div class="order-total">$42.00</div>
+                                        <div class="status-wrap">
+                                            <span class="status preparing"
+                                                >Preparing</span
+                                            ><button class="tiny-action">
+                                                →
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="order-row">
+                                        <div class="order-id">
+                                            <span class="order-dot blue"></span
+                                            ><strong>#1041</strong
+                                            ><small
+                                                >Table 3 · Noah Williams</small
+                                            >
+                                        </div>
+                                        <div class="order-detail">
+                                            <span>4 items</span
+                                            ><small>12:35 PM</small>
+                                        </div>
+                                        <div class="order-total">$86.50</div>
+                                        <div class="status-wrap">
+                                            <span class="status served"
+                                                >Served</span
+                                            >
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                            <section class="surface pulse-surface">
+                                <div class="surface-heading">
+                                    <div>
+                                        <h2>Today at a glance</h2>
+                                        <p>Performance across your floor.</p>
+                                    </div>
+                                    <span class="date-filter">Today ⌄</span>
+                                </div>
+                                <div class="pulse-chart">
+                                    <div class="chart-labels">
+                                        <span>$5k</span><span>$3k</span
+                                        ><span>$0</span>
+                                    </div>
+                                    <div class="chart-area">
+                                        <div class="grid-line one"></div>
+                                        <div class="grid-line two"></div>
+                                        <div class="grid-line four"></div>
+                                        <svg
+                                            viewBox="0 0 420 150"
+                                            preserveAspectRatio="none"
+                                        >
+                                            <path
+                                                d="M0,137 C32,128 44,108 73,116 S110,72 139,84 S170,102 196,78 S226,93 253,61 S284,72 313,39 S344,53 374,20 S401,29 420,13"
+                                                fill="none"
+                                                stroke="#e57b59"
+                                                stroke-width="3"
+                                            />
+                                        </svg>
+                                        <div class="chart-days">
+                                            <span>8 AM</span><span>12 PM</span
+                                            ><span>4 PM</span><span>6 PM</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </section>
+
+                    <section class="view-panel" data-panel="orders">
+                        <div class="page-heading">
+                            <div>
+                                <p class="eyebrow">Workspace / Orders</p>
+                                <h1>Order queue</h1>
+                                <p class="heading-copy">
+                                    Keep the kitchen and floor moving in sync.
+                                </p>
+                            </div>
+                        </div>
+                        <section class="surface full-surface">
+                            <div class="surface-heading">
+                                <div>
+                                    <h2>Today’s orders</h2>
+                                    <p>Filter the active service queue.</p>
+                                </div>
+                            </div>
+                            <div class="large-order">
+                                <div class="order-id">
+                                    <span class="order-dot sage"></span
+                                    ><strong>#1043</strong
+                                    ><small>Bar service · Mahmoud</small>
+                                </div>
+                                <div class="large-items">
+                                    <b>1 item</b><span>Miso glazed salmon</span>
+                                </div>
+                                <span class="status ready">Ready</span
+                                ><b>$28.00</b>
+                            </div>
+                            <div class="large-order">
+                                <div class="order-id">
+                                    <span class="order-dot coral"></span
+                                    ><strong>#1042</strong
+                                    ><small>Table 8 · Maya Thompson</small>
+                                </div>
+                                <div class="large-items">
+                                    <b>2 items</b
+                                    ><span>Salmon, seasonal greens</span>
+                                </div>
+                                <span class="status preparing">Preparing</span
+                                ><b>$42.00</b>
+                            </div>
+                        </section>
+                    </section>
+                </div>
+            </main>
+        </div>
+
+        <script>
+            const navItems = document.querySelectorAll("[data-view]");
+            const panels = document.querySelectorAll("[data-panel]");
+
+            navItems.forEach((item) =>
+                item.addEventListener("click", () => {
+                    const view = item.dataset.view;
+                    navItems.forEach((element) =>
+                        element.classList.toggle(
+                            "active",
+                            element.dataset.view === view,
+                        ),
+                    );
+                    panels.forEach((panel) =>
+                        panel.classList.toggle(
+                            "active",
+                            panel.dataset.panel === view,
+                        ),
+                    );
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                }),
+            );
+
+            document
+                .getElementById("menu-toggle")
+                ?.addEventListener("click", () => {
+                    document.getElementById("sidebar").classList.toggle("open");
+                });
+        </script>
+    </body>
+</html>

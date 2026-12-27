@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Plate & Pine | Good food. Good company.</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="preload"
+            as="style"
+            href="http://127.0.0.1:8000/build/assets/app-BRulhi24.css"
+        />
+        <link
+            rel="modulepreload"
+            as="script"
+            href="http://127.0.0.1:8000/build/assets/app-CqKY6D2w.js"
+        />
+        <link
+            rel="stylesheet"
+            href="http://127.0.0.1:8000/build/assets/app-BRulhi24.css"
+        />
+        <script
+            type="module"
+            src="http://127.0.0.1:8000/build/assets/app-CqKY6D2w.js"
+        ></script>
+    </head>
+    <body class="restaurant-site">
+        <header class="restaurant-nav">
+            <a class="restaurant-brand" href="http://127.0.0.1:8000"
+                ><span class="brand-mark">P</span
+                ><span>plate <i>&</i> pine</span></a
+            >
+            <nav>
+                <a href="#story">Our table</a><a href="#menu">Menu</a
+                ><a href="#reserve">Reservations</a><a href="#visit">Visit</a>
+            </nav>
+            <div class="guest-nav-actions">
+                <button class="cart-trigger" id="cart-trigger" type="button">
+                    Cart <b id="cart-count">0</b></button
+                ><a class="nav-reserve" href="#reserve"
+                    >Reserve a table <span>-></span></a
+                >
+            </div>
+            <button
+                class="restaurant-menu-toggle"
+                id="restaurant-menu-toggle"
+                type="button"
+            >
+                Menu
+            </button>
+        </header>
+        <main>
+            <section class="restaurant-hero">
+                <div class="hero-photo"><div class="photo-dish"></div></div>
+                <div class="hero-copy">
+                    <p class="eyebrow">
+                        Downtown, New York
+                        <span class="live-pill"
+                            ><span></span> Open tonight</span
+                        >
+                    </p>
+                    <h1>Good food.<br /><em>Good company.</em></h1>
+                    <p class="hero-lede">
+                        A neighborhood restaurant shaped by the seasons, the
+                        people around our table, and the simple joy of staying
+                        for one more glass.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="restaurant-button" href="#menu"
+                            >Order from the menu <span>-></span></a
+                        ><a class="quiet-link" href="#reserve"
+                            >Reserve your table <span>v</span></a
+                        >
+                    </div>
+                    <div class="hero-meta">
+                        <span>Open today <b>11:30 AM - 11:00 PM</b></span
+                        ><span>Walk-ins welcome</span>
+                    </div>
+                </div>
+            </section>
+            <section class="restaurant-marquee">
+                <span>Seasonal cooking</span><i>*</i
+                ><span>Warm hospitality</span><i>*</i
+                ><span>Downtown, always</span><i>*</i
+                ><span>Seasonal cooking</span>
+            </section>
+            <section class="restaurant-story" id="story">
+                <div class="section-kicker">01 / Our table</div>
+                <div>
+                    <h2>Come as you are.<br /><em>Stay for the story.</em></h2>
+                    <p>
+                        Plate & Pine is a room for long lunches, late dinners,
+                        and the people who make an ordinary Tuesday feel worth
+                        remembering. Our menu follows the market, but our
+                        welcome stays the same.
+                    </p>
+                    <a class="quiet-link dark" href="#menu"
+                        >Meet the menu <span>-></span></a
+                    >
+                </div>
+                <div class="story-note">
+                    <span>Since 2018</span
+                    ><b>Good things take time.<br />We make time for them.</b>
+                </div>
+            </section>
+            <section class="menu-feature" id="menu">
+                <div class="section-kicker">
+                    02 / From the kitchen <span>Available today</span>
+                </div>
+                <div class="menu-feature-head">
+                    <div>
+                        <h2>A little something<br /><em>for everyone.</em></h2>
+                        <p class="menu-intro">
+                            Browse by course, add your favorites, and choose
+                            dine-in or delivery at checkout.
+                        </p>
+                    </div>
+                    <button
+                        class="restaurant-button cart-trigger"
+                        type="button"
+                    >
+                        Open cart <span>-></span>
+                    </button>
+                </div>
+                <div class="menu-categories" role="tablist">
+                    <button
+                        class="category-tab active"
+                        data-category="all"
+                        type="button"
+                    >
+                        Everything</button
+                    ><button
+                        class="category-tab"
+                        data-category="Desserts"
+                        type="button"
+                    >
+                        Desserts</button
+                    ><button
+                        class="category-tab"
+                        data-category="Drinks"
+                        type="button"
+                    >
+                        Drinks</button
+                    ><button
+                        class="category-tab"
+                        data-category="Mains"
+                        type="button"
+                    >
+                        Mains</button
+                    ><button
+                        class="category-tab"
+                        data-category="Sides"
+                        type="button"
+                    >
+                        Sides</button
+                    ><button
+                        class="category-tab"
+                        data-category="Starters"
+                        type="button"
+                    >
+                        Starters
+                    </button>
+                </div>
+                <div class="guest-menu-grid">
+                    <article class="guest-dish" data-menu-category="Desserts">
+                        <div class="guest-dish-art cake"><span>*</span></div>
+                        <div class="guest-dish-copy">
+                            <div>
+                                <small>Desserts</small>
+                                <h3>Olive oil cake</h3>
+                            </div>
+                            <strong>$11</strong>
+                        </div>
+                        <p>
+                            Thoughtfully sourced, simply prepared, meant to be
+                            shared.
+                        </p>
+                        <button
+                            class="add-to-cart"
+                            type="button"
+                            data-id="5"
+                            data-name="Olive oil cake"
+                            data-price="11.00"
+                        >
+                            Add to order <span>+</span>
+                        </button>
+                    </article>
+                    <article class="guest-dish" data-menu-category="Drinks">
+                        <div class="guest-dish-art spritz"><span>*</span></div>
+                        <div class="guest-dish-copy">
+                            <div>
+                                <small>Drinks</small>
+                                <h3>Garden spritz</h3>
+                            </div>
+                            <strong>$14</strong>
+                        </div>
+                        <p>
+                            Thoughtfully sourced, simply prepared, meant to be
+                            shared.
+                        </p>
+                        <button
+                            class="add-to-cart"
+                            type="button"
+                            data-id="4"
+                            data-name="Garden spritz"
+                            data-price="14.00"
+                        >
+                            Add to order <span>+</span>
+                        </button>
+                    </article>
+                    <article class="guest-dish" data-menu-category="Mains">
+                        <div class="guest-dish-art salmon"><span>*</span></div>
+                        <div class="guest-dish-copy">
+                            <div>
+                                <small>Mains</small>
+                                <h3>Miso glazed salmon</h3>
+                            </div>
+                            <strong>$28</strong>
+                        </div>
+                        <p>
+                            Thoughtfully sourced, simply prepared, meant to be
+                            shared.
+                        </p>
+                        <button
+                            class="add-to-cart"
+                            type="button"
+                            data-id="1"
+                            data-name="Miso glazed salmon"
+                            data-price="28.00"
+                        >
+                            Add to order <span>+</span>
+                        </button>
+                    </article>
+                    <article class="guest-dish" data-menu-category="Sides">
+                        <div class="guest-dish-art greens"><span>*</span></div>
+                        <div class="guest-dish-copy">
+                            <div>
+                                <small>Sides</small>
+                                <h3>Charred broccolini</h3>
+                            </div>
+                            <strong>$12</strong>
+                        </div>
+                        <p>
+                            Thoughtfully sourced, simply prepared, meant to be
+                            shared.
+                        </p>
+                        <button
+                            class="add-to-cart"
+                            type="button"
+                            data-id="2"
+                            data-name="Charred broccolini"
+                            data-price="12.00"
+                        >
+                            Add to order <span>+</span>
+                        </button>
+                    </article>
+                    <article class="guest-dish" data-menu-category="Starters">
+                        <div class="guest-dish-art burrata"><span>*</span></div>
+                        <div class="guest-dish-copy">
+                            <div>
+                                <small>Starters</small>
+                                <h3>Burrata &amp; heirloom tomato</h3>
+                            </div>
+                            <strong>$16</strong>
+                        </div>
+                        <p>
+                            Thoughtfully sourced, simply prepared, meant to be
+                            shared.
+                        </p>
+                        <button
+                            class="add-to-cart"
+                            type="button"
+                            data-id="3"
+                            data-name="Burrata &amp; heirloom tomato"
+                            data-price="16.00"
+                        >
+                            Add to order <span>+</span>
+                        </button>
+                    </article>
+                </div>
+            </section>
+            <section class="reservation-section" id="reserve">
+                <div class="reservation-intro">
+                    <div class="section-kicker">03 / Your table</div>
+                    <h2>Make a night<br /><em>of it.</em></h2>
+                    <p>
+                        Tell us when you would like to join us. We will take
+                        care of the rest.
+                    </p>
+                    <div class="reservation-details">
+                        <span><b>Monday - Sunday</b>11:30 AM - 11:00 PM</span
+                        ><span><b>Find us</b>18 Pine Street, Downtown</span>
+                    </div>
+                </div>
+                <form
+                    class="reservation-form"
+                    method="POST"
+                    action="http://127.0.0.1:8000/reservations"
+                >
+                    <input
+                        type="hidden"
+                        name="_token"
+                        value="4jcLpaKoCJUyiiaB3y1bvk1g3xFtZPuvWEXy45OY"
+                        autocomplete="off"
+                    /><label for="reservation-name">Your name</label
+                    ><input
+                        id="reservation-name"
+                        name="name"
+                        value=""
+                        placeholder="Maya Thompson"
+                        required
+                    /><label for="reservation-email">Email address</label
+                    ><input
+                        id="reservation-email"
+                        name="email"
+                        type="email"
+                        value=""
+                        placeholder="maya@example.com"
+                        required
+                    />
+                    <div class="reservation-fields">
+                        <div>
+                            <label for="reservation-date">Date</label
+                            ><input
+                                id="reservation-date"
+                                name="date"
+                                type="date"
+                                value=""
+                                required
+                            />
+                        </div>
+                        <div>
+                            <label for="reservation-time">Time</label
+                            ><input
+                                id="reservation-time"
+                                name="time"
+                                type="time"
+                                value="19:00"
+                                required
+                            />
+                        </div>
+                        <div>
+                            <label for="reservation-guests">Guests</label
+                            ><select id="reservation-guests" name="guests">
+                                <option value="1">1 guest</option>
+                                <option value="2">2 guests</option>
+                                <option value="3">3 guests</option>
+                                <option value="4">4 guests</option>
+                                <option value="5">5 guests</option>
+                                <option value="6">6 guests</option>
+                                <option value="7">7 guests</option>
+                                <option value="8">8 guests</option>
+                                <option value="9">9 guests</option>
+                                <option value="10">10 guests</option>
+                                <option value="11">11 guests</option>
+                                <option value="12">12 guests</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="restaurant-button" type="submit">
+                        Request a reservation <span>-></span></button
+                    ><small class="form-note"
+                        >Reservations are held for 15 minutes. For parties of
+                        8+, please call us.</small
+                    >
+                </form>
+            </section>
+            <section class="contact-section" id="visit">
+                <div class="section-kicker">04 / Visit us</div>
+                <div class="contact-grid">
+                    <div>
+                        <h2>Come find<br /><em>your table.</em></h2>
+                        <p>18 Pine Street<br />Downtown, New York 10012</p>
+                        <a
+                            class="quiet-link dark"
+                            href="https://maps.google.com/?q=18+Pine+Street+New+York"
+                            target="_blank"
+                            rel="noreferrer"
+                            >Get directions <span>-></span></a
+                        >
+                    </div>
+                    <div class="contact-block">
+                        <b>Hours</b
+                        ><span>Monday - Sunday<br />11:30 AM - 11:00 PM</span
+                        ><b>Call</b
+                        ><a href="tel:+12125550182">+1 (212) 555-0182</a
+                        ><b>Email</b
+                        ><a href="mailto:hello@platepine.test"
+                            >hello@platepine.test</a
+                        >
+                    </div>
+                    <div class="contact-block">
+                        <b>Good to know</b
+                        ><span
+                            >Walk-ins welcome<br />Reservations recommended<br />Outdoor
+                            seating available</span
+                        >
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="restaurant-footer">
+            <div class="restaurant-brand">
+                <span class="brand-mark">P</span
+                ><span>plate <i>&</i> pine</span>
+            </div>
+            <p>Good food. Good company. Downtown.</p>
+            <div>
+                <a href="tel:+12125550182">Call us</a><span>/</span
+                ><a href="mailto:hello@platepine.test">Email</a><span>/</span
+                ><a href="/control-panel">Team login</a>
+            </div>
+        </footer>
+        <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+            <div class="cart-drawer-head">
+                <div>
+                    <p class="eyebrow">Your order</p>
+                    <h2>At the table</h2>
+                </div>
+                <button id="cart-close" type="button" aria-label="Close cart">
+                    x
+                </button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <p class="cart-empty">
+                    Your cart is empty. Add something from the menu.
+                </p>
+            </div>
+            <div class="cart-total">
+                <span>Total</span><strong id="cart-total">$0.00</strong>
+            </div>
+            <form
+                class="checkout-form"
+                method="POST"
+                action="http://127.0.0.1:8000/checkout"
+            >
+                <input
+                    type="hidden"
+                    name="_token"
+                    value="4jcLpaKoCJUyiiaB3y1bvk1g3xFtZPuvWEXy45OY"
+                    autocomplete="off"
+                />
+                <div id="checkout-items"></div>
+                <label for="checkout-name">Name</label
+                ><input
+                    id="checkout-name"
+                    name="name"
+                    placeholder="Your name"
+                    required
+                /><label for="checkout-email">Email</label
+                ><input
+                    id="checkout-email"
+                    name="email"
+                    type="email"
+                    placeholder="you@example.com"
+                    required
+                />
+                <div class="checkout-mode">
+                    <label
+                        ><input
+                            type="radio"
+                            name="fulfillment_type"
+                            value="dine_in"
+                            checked
+                        />
+                        Dine in</label
+                    ><label
+                        ><input
+                            type="radio"
+                            name="fulfillment_type"
+                            value="delivery"
+                        />
+                        Delivery</label
+                    >
+                </div>
+                <div id="dine-in-fields">
+                    <label for="checkout-table">Table number</label
+                    ><select id="checkout-table" name="restaurant_table_id">
+                        <option value="">Choose a table</option>
+                        <option value="1">Table 1 (2 seats)</option>
+                        <option value="4">Table 4 (6 seats)</option>
+                        <option value="5">Table 5 (2 seats)</option>
+                        <option value="6">Table 6 (4 seats)</option>
+                    </select>
+                </div>
+                <div id="delivery-fields" hidden>
+                    <label for="delivery-address">Delivery address</label
+                    ><input
+                        id="delivery-address"
+                        name="delivery_address"
+                        placeholder="Street, city, zip"
+                    />
+                </div>
+                <label for="payment-method">Payment</label
+                ><select id="payment-method" name="payment_method">
+                    <option value="pay_at_table">Pay at table</option>
+                    <option value="card">Card at checkout</option></select
+                ><button
+                    class="restaurant-button checkout-submit"
+                    type="submit"
+                >
+                    Place order <span>-></span>
+                </button>
+            </form>
+        </aside>
+        <script>
+            const cart = {}; const cartDrawer = document.getElementById('cart-drawer'); const cartItems = document.getElementById('cart-items'); const cartCount = document.getElementById('cart-count'); const cartTotal = document.getElementById('cart-total'); const checkoutItems = document.getElementById('checkout-items');
+            document.querySelectorAll('.add-to-cart').forEach((button) => button.addEventListener('click', () => { const item = cart[button.dataset.id] ?? { id: button.dataset.id, name: button.dataset.name, price: Number(button.dataset.price), quantity: 0 }; item.quantity += 1; cart[item.id] = item; renderCart(); openCart(); }));
+            function renderCart() { const items = Object.values(cart); const count = items.reduce((sum, item) => sum + item.quantity, 0); const total = items.reduce((sum, item) => sum + item.quantity * item.price, 0); cartCount.textContent = count; cartTotal.textContent = '$' + total.toFixed(2); checkoutItems.innerHTML = items.map((item) => `<input type="hidden" name="items[${item.id}]" value="${item.quantity}">`).join(""); cartItems.innerHTML = items.length ? items.map((item) => `<div class="cart-line"><div><b>${item.name}</b><small>$${item.price.toFixed(2)} each</small></div><div class="cart-quantity"><button type="button" data-cart-minus="${item.id}">-</button><span>${item.quantity}</span><button type="button" data-cart-plus="${item.id}">+</button></div></div>`).join('') : '<p class="cart-empty">Your cart is empty. Add something from the menu.</p>'; document.querySelectorAll('[data-cart-minus]').forEach((button) => button.addEventListener('click', () => changeQuantity(button.dataset.cartMinus, -1))); document.querySelectorAll('[data-cart-plus]').forEach((button) => button.addEventListener('click', () => changeQuantity(button.dataset.cartPlus, 1)); }
+            function changeQuantity(id, delta) { cart[id].quantity += delta; if (cart[id].quantity <= 0) delete cart[id]; renderCart(); }
+            function openCart() { cartDrawer.classList.add('open'); cartDrawer.setAttribute('aria-hidden', 'false'); }
+            document.querySelectorAll('.cart-trigger').forEach((button) => button.addEventListener('click', openCart)); document.getElementById('cart-close').addEventListener('click', () => { cartDrawer.classList.remove('open'); cartDrawer.setAttribute('aria-hidden', 'true'); }); document.querySelectorAll('[name="fulfillment_type"]').forEach((radio) => radio.addEventListener('change', () => { const delivery = radio.value === 'delivery' && radio.checked; document.getElementById('delivery-fields').hidden = !delivery; document.getElementById('dine-in-fields').hidden = delivery; document.getElementById('checkout-table').required = !delivery; document.getElementById('delivery-address').required = delivery; })); document.querySelectorAll('.category-tab').forEach((tab) => tab.addEventListener('click', () => { document.querySelectorAll('.category-tab').forEach((item) => item.classList.remove('active')); tab.classList.add('active'); document.querySelectorAll('[data-menu-category]').forEach((item) => { item.hidden = tab.dataset.category !== 'all' && item.dataset.category !== tab.dataset.category; }); }));
+        </script>
+    </body>
+</html>
